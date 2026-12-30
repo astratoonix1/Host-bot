@@ -1,6 +1,9 @@
 {
   "active": true,
   "owner": "raj_dev_01",
+  "admin_ids": [5804953849],
+  "log_channel_id": -1002390669882,
+  "blocked_bots": [],
   "movie_group": "https://t.me/+u4cmm3JmIrFlNzZl",
   "update_channel": "https://t.me/raj_update_channel",
   "support_group": "https://t.me/raj_support_group",
